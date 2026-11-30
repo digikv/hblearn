@@ -1,0 +1,7 @@
+description=hblearn: machine learning basics (regression, trees, forests, k-means, PCA)
+
+libpaths=lib/${hb_plat}/${hb_comp}
+libs=hblearn
+
+# hblearn uses hbnumpy: clone https://github.com/digikv/hbnumpy next to hblearn
+hbcs=../hbnumpy/hbnumpy.hbc

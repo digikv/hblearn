@@ -1,0 +1,12 @@
+# hblearn: machine learning basics for Harbour
+#   hbmk2 hblearn.hbp            -> lib/<platform>/<compiler>/
+# then programs:  hbmk2 myprog.prg <path>/hblearn.hbc
+-hblib
+-inc
+-olib/${hb_plat}/${hb_comp}/${hb_name}
+-workdir=obj/${hb_plat}/${hb_comp}
+
+-w3 -es2
+
+hblearn.prg
+hlcore.c
