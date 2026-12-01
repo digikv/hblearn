@@ -115,3 +115,9 @@ The same license as Harbour: GPL 2 or later, with the Harbour exception, which a
 into programs under any license (see `LICENSE.txt`). `tests/iris.csv`: the Iris data of
 R. A. Fisher (1936), from the UCI Machine Learning Repository, with the two corrections that
 scikit-learn uses (rows 35 and 38).
+
+## Support
+
+This library is developed in my spare time. If it helps you in your work, a voluntary donation to support further development is warmly appreciated:
+
+- **PayPal:** `digikv@yahoo.com` ([donate](https://www.paypal.com/donate/?business=digikv%40yahoo.com&currency_code=EUR))
